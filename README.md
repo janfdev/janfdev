@@ -30,8 +30,6 @@
 
 <p align="center">
 Software Engineer &amp; Fullstack Developer based in Cirebon, Indonesia. I build web platforms end to end with TypeScript - React and Next.js on the frontend, NestJS and PostgreSQL on the backend - with a focus on clean architecture, end-to-end type safety, and automated testing.<br>
-Currently building an enterprise operations and analytics platform at Raxza Global Technology. Previously built a digital library platform backed by 880 passing tests. 2x competition winner: 3rd Place ASTA 2026 (EKRAF) with RERASA and 2nd Place at the Ficpactcup Web Development Competition with SmartSeum.<br>
-Portfolio: https://rizqinoorfauzan.my.id
 </p>
 
 ###
