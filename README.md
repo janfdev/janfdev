@@ -4,6 +4,7 @@
 -->
 
 
+
 <div align="center">
   <h1>Rizqi Noor Fauzan</h1>
   <a href="https://git.io/typing-svg">
