@@ -1,10 +1,3 @@
-<!-- <a href="https://github.com/janfdev">
-  <img src="https://www.gitskins.com/api/section/hero?username=janfdev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F139660395%3Fu%3D2f387088de36e6c02603b9b4c93507457dc7b091%26v%3D4&variant=space-shooter&v=space-hero-5&mode=dark" width="100%" alt="janfdev animated terminal profile" />
-</a>
--->
-
-
-
 <div align="center">
   <h1>Rizqi Noor Fauzan</h1>
   <a href="https://git.io/typing-svg">
